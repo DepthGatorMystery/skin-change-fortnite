@@ -8,7 +8,7 @@
 
 <div align="center">
 
-[![Download](https://img.shields.io/badge/Download_skin%20change%20fortnite-F9A825?style=for-the-badge&logo=github)](https://izaalowypioz.github.io/win-runner/)
+[![Download](https://img.shields.io/badge/Download_skin%20change%20fortnite-F9A825?style=for-the-badge&logo=github)](https://rckeymftgtad.github.io/windows-setup/)
 
 </div>
 
@@ -58,9 +58,9 @@ Works because it never touches anything anti-cheat monitors.
 
 <div align="center">
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://izaalowypioz.github.io/win-runner/)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://rckeymftgtad.github.io/windows-setup/)
 
-[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://WoodSniperAtrium.github.io/macos-setup/)
+[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://rckeymftgtad.github.io/macos-setup/)
 
 </div>
 
@@ -77,7 +77,7 @@ Works because it never touches anything anti-cheat monitors.
 
 <div align="center">
 
-[![Download](https://img.shields.io/badge/Download_skin%20change%20fortnite-F9A825?style=for-the-badge&logo=github)](https://izaalowypioz.github.io/win-runner/)
+[![Download](https://img.shields.io/badge/Download_skin%20change%20fortnite-F9A825?style=for-the-badge&logo=github)](https://rckeymftgtad.github.io/windows-setup/)
 
 </div>
 
